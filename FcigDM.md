@@ -24,4 +24,4 @@ This area of the wiki attempts to give the reader a central point for dm efforts
 
 <i><b>Note:</b> at time of writing not all institutions have code in this wiki...</i>
 
-Browse the svn trunk at <a href='http://code.google.com/p/ala-datamob/source/browse/#svn%2Ftrunk%2Fbiodomains%2Ffcig-ozcam'>http://code.google.com/p/ala-datamob/source/browse/</a> (links to <i>biodomains->fcig-ozcam</i>)
+Browse the source at [https://github.com/AtlasOfLivingAustralia/ala-datamob](https://github.com/AtlasOfLivingAustralia/ala-datamob) (links to <i>biodomains->fcig-ozcam</i>)
